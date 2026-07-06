@@ -1,6 +1,6 @@
 .env
 .env.*
 !.env.example
-index.html
-mailer.js
+/index.html
+/mailer.js
 README.md
